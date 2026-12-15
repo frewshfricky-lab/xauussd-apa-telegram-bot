@@ -1,5 +1,5 @@
 {
-  "status": "ACTIVE",
+  "status": "TP_HIT",
   "fingerprint": "BUY|3669.32|3658.07|3703.09",
   "signal_time": "2026-12-15 13:45:00+00:00",
   "side": "BUY",
@@ -9,5 +9,8 @@
   "rr": 3.0,
   "bias": "H4 NEUTRAL / H1 BULLISH",
   "reason": "SWING LOW liquidity sweep + M15 CHoCH/BOS confirmation",
-  "created_at": "2026-12-15T02:46:36.551346+00:00"
+  "created_at": "2026-12-15T02:46:36.551346+00:00",
+  "closed_price": 3703.09,
+  "closed_time": "2026-12-15 15:59:00+00:00",
+  "closed_pips": 3377.0
 }
