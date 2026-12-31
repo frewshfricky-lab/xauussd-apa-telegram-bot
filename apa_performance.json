@@ -472,6 +472,17 @@
       "result": "TP_HIT",
       "pips": 8874.0,
       "fingerprint": "SELL|3611.24|3640.82|3522.5"
+    },
+    {
+      "closed_at": "2026-12-31 13:45:00+00:00",
+      "side": "SELL",
+      "entry": 3514.89,
+      "exit": 3547.0,
+      "sl": 3547.0,
+      "tp": 3418.55,
+      "result": "SL_HIT",
+      "pips": -3211.0,
+      "fingerprint": "SELL|3514.89|3547.0|3418.55"
     }
   ]
 }
