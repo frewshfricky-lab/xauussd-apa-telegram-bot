@@ -1,16 +1,13 @@
 {
-  "status": "TP_HIT",
-  "fingerprint": "SELL|3611.24|3640.82|3522.5",
-  "signal_time": "2026-12-28 13:30:00+00:00",
+  "status": "ACTIVE",
+  "fingerprint": "SELL|3514.89|3547.0|3418.55",
+  "signal_time": "2026-12-31 12:45:00+00:00",
   "side": "SELL",
-  "entry": 3611.24,
-  "sl": 3640.82,
-  "tp": 3522.5,
+  "entry": 3514.89,
+  "sl": 3547.0,
+  "tp": 3418.55,
   "rr": 3.0,
-  "bias": "H4 NEUTRAL / H1 BEARISH",
-  "reason": "EQUAL HIGHS liquidity sweep + M15 CHoCH/BOS confirmation",
-  "created_at": "2026-12-28T02:41:17.465991+00:00",
-  "closed_price": 3522.5,
-  "closed_time": "2026-12-31 00:22:00+00:00",
-  "closed_pips": 8874.0
+  "bias": "H4 BEARISH / H1 BEARISH",
+  "reason": "SWING HIGH liquidity sweep + M15 CHoCH/BOS confirmation",
+  "created_at": "2026-12-31T01:58:08.674610+00:00"
 }
